@@ -1,0 +1,74 @@
+[
+    {
+        "customer_name": "Baterna",
+        "customer_id": "001",
+        "order_id": "01",
+        "service": "Wash",
+        "weight": 5.0,
+        "price_per_kg": 45,
+        "total": 225.0
+    },
+    {
+        "customer_name": "Cinco",
+        "customer_id": "002",
+        "order_id": "02",
+        "service": "Dry",
+        "weight": 2.0,
+        "price_per_kg": 45,
+        "total": 90.0
+    },
+    {
+        "customer_name": "exit",
+        "customer_id": "clear",
+        "order_id": "1",
+        "service": "Dry",
+        "weight": 2.0,
+        "price_per_kg": 45,
+        "total": 90.0
+    },
+    {
+        "customer_name": "Jords Palawit",
+        "customer_id": "0011",
+        "order_id": "2000",
+        "service": "Wash",
+        "weight": 2.0,
+        "price_per_kg": 45,
+        "total": 90.0
+    },
+    {
+        "customer_name": "Baternski",
+        "customer_id": "C001",
+        "order_id": "O001",
+        "service": "Wash",
+        "weight": 40.0,
+        "price_per_kg": 45,
+        "total": 1800.0
+    },
+    {
+        "customer_name": "Ana Santos",
+        "customer_id": "D001",
+        "order_id": "P001",
+        "service": "Wash",
+        "weight": 3.0,
+        "price_per_kg": 45,
+        "total": 135.0
+    },
+    {
+        "customer_name": "practice",
+        "customer_id": "c22",
+        "order_id": "22",
+        "service": "Wash",
+        "weight": 50.0,
+        "price_per_kg": 45,
+        "total": 2250.0
+    },
+    {
+        "customer_name": "Roosevelt Lagumbay Baterna",
+        "customer_id": "C003",
+        "order_id": "O003",
+        "service": "Wash",
+        "weight": 50.0,
+        "price_per_kg": 45,
+        "total": 2250.0
+    }
+]
